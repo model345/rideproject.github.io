@@ -366,31 +366,31 @@
             "issue-0009-mosaics-from-underground"
         ]
     },
-    "DSC_0681.jpg": {
+    "DSC_0681.png": {
         "type": "SCREENSHOT",
-        "date": "2026:08:21 14:09:47",
+        "date": null,
         "srcs": {
-            "src_org": "../vault_target/GALLERY/DRAWINGS/DSC_0681.jpg"
+            "src_org": "../vault_target/GALLERY/DRAWINGS/DSC_0681.png"
         },
         "blogposts": [
             "issue-0006-3-line-drawings"
         ]
     },
-    "DSC_0685.jpg": {
+    "DSC_0685.png": {
         "type": "SCREENSHOT",
-        "date": "2026:08:21 14:10:43",
+        "date": null,
         "srcs": {
-            "src_org": "../vault_target/GALLERY/DRAWINGS/DSC_0685.jpg"
+            "src_org": "../vault_target/GALLERY/DRAWINGS/DSC_0685.png"
         },
         "blogposts": [
             "issue-0006-3-line-drawings"
         ]
     },
-    "DSC_0688.jpg": {
+    "DSC_0688.png": {
         "type": "SCREENSHOT",
-        "date": "2026:08:21 14:11:29",
+        "date": null,
         "srcs": {
-            "src_org": "../vault_target/GALLERY/DRAWINGS/DSC_0688.jpg"
+            "src_org": "../vault_target/GALLERY/DRAWINGS/DSC_0688.png"
         },
         "blogposts": [
             "issue-0006-3-line-drawings"
