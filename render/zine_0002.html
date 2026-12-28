@@ -82,6 +82,8 @@
         
 
 
+<!-- onclick="window.location.href='/render/search.html?query='"> -->   
+
 <div class="tag-container">
 
     <div class="option-line">
@@ -91,9 +93,24 @@
             <button type="button" 
                 class="chip-label" 
                 data-category="zine"
-                onclick="window.location.href='/render/search.html?query=zine'">
+                onclick="goToSearch('zine')">
                 zine
             </button>
+
+            <script>
+
+              function goToSearch(category) {
+
+                const { hostname, pathname, origin } = window.location;
+                // Detect '/repo-name' on github.io project sites; empty on localhost/custom domains
+                const base = hostname.endsWith("github.io")
+                  ? "/" + pathname.split("/").filter(Boolean)[0]
+                  : "";
+
+                window.location.href = `${origin}${base}/render/search.html?query=${encodeURIComponent(category)}`;
+
+              }
+            </script>
 
                 <!-- <input type="radio" class="chip-input" id="zine" name="zine" value="zine">
                 <label class="chip-label" for="zine">zine</label> -->
@@ -103,9 +120,24 @@
             <button type="button" 
                 class="chip-label" 
                 data-category="blogpost"
-                onclick="window.location.href='/render/search.html?query=blogpost'">
+                onclick="goToSearch('blogpost')">
                 blogpost
             </button>
+
+            <script>
+
+              function goToSearch(category) {
+
+                const { hostname, pathname, origin } = window.location;
+                // Detect '/repo-name' on github.io project sites; empty on localhost/custom domains
+                const base = hostname.endsWith("github.io")
+                  ? "/" + pathname.split("/").filter(Boolean)[0]
+                  : "";
+
+                window.location.href = `${origin}${base}/render/search.html?query=${encodeURIComponent(category)}`;
+
+              }
+            </script>
 
                 <!-- <input type="radio" class="chip-input" id="blogpost" name="blogpost" value="blogpost">
                 <label class="chip-label" for="blogpost">blogpost</label> -->
@@ -115,9 +147,24 @@
             <button type="button" 
                 class="chip-label" 
                 data-category="tuck-knee"
-                onclick="window.location.href='/render/search.html?query=tuck-knee'">
+                onclick="goToSearch('tuck-knee')">
                 tuck-knee
             </button>
+
+            <script>
+
+              function goToSearch(category) {
+
+                const { hostname, pathname, origin } = window.location;
+                // Detect '/repo-name' on github.io project sites; empty on localhost/custom domains
+                const base = hostname.endsWith("github.io")
+                  ? "/" + pathname.split("/").filter(Boolean)[0]
+                  : "";
+
+                window.location.href = `${origin}${base}/render/search.html?query=${encodeURIComponent(category)}`;
+
+              }
+            </script>
 
                 <!-- <input type="radio" class="chip-input" id="tuck-knee" name="tuck-knee" value="tuck-knee">
                 <label class="chip-label" for="tuck-knee">tuck-knee</label> -->

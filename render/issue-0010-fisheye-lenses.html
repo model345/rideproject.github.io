@@ -82,6 +82,8 @@
         
 
 
+<!-- onclick="window.location.href='/render/search.html?query='"> -->   
+
 <div class="tag-container">
 
     <div class="option-line">
@@ -91,9 +93,24 @@
             <button type="button" 
                 class="chip-label" 
                 data-category="blogpost"
-                onclick="window.location.href='/render/search.html?query=blogpost'">
+                onclick="goToSearch('blogpost')">
                 blogpost
             </button>
+
+            <script>
+
+              function goToSearch(category) {
+
+                const { hostname, pathname, origin } = window.location;
+                // Detect '/repo-name' on github.io project sites; empty on localhost/custom domains
+                const base = hostname.endsWith("github.io")
+                  ? "/" + pathname.split("/").filter(Boolean)[0]
+                  : "";
+
+                window.location.href = `${origin}${base}/render/search.html?query=${encodeURIComponent(category)}`;
+
+              }
+            </script>
 
                 <!-- <input type="radio" class="chip-input" id="blogpost" name="blogpost" value="blogpost">
                 <label class="chip-label" for="blogpost">blogpost</label> -->
@@ -103,9 +120,24 @@
             <button type="button" 
                 class="chip-label" 
                 data-category="reel"
-                onclick="window.location.href='/render/search.html?query=reel'">
+                onclick="goToSearch('reel')">
                 reel
             </button>
+
+            <script>
+
+              function goToSearch(category) {
+
+                const { hostname, pathname, origin } = window.location;
+                // Detect '/repo-name' on github.io project sites; empty on localhost/custom domains
+                const base = hostname.endsWith("github.io")
+                  ? "/" + pathname.split("/").filter(Boolean)[0]
+                  : "";
+
+                window.location.href = `${origin}${base}/render/search.html?query=${encodeURIComponent(category)}`;
+
+              }
+            </script>
 
                 <!-- <input type="radio" class="chip-input" id="reel" name="reel" value="reel">
                 <label class="chip-label" for="reel">reel</label> -->
@@ -115,9 +147,24 @@
             <button type="button" 
                 class="chip-label" 
                 data-category="shooting"
-                onclick="window.location.href='/render/search.html?query=shooting'">
+                onclick="goToSearch('shooting')">
                 shooting
             </button>
+
+            <script>
+
+              function goToSearch(category) {
+
+                const { hostname, pathname, origin } = window.location;
+                // Detect '/repo-name' on github.io project sites; empty on localhost/custom domains
+                const base = hostname.endsWith("github.io")
+                  ? "/" + pathname.split("/").filter(Boolean)[0]
+                  : "";
+
+                window.location.href = `${origin}${base}/render/search.html?query=${encodeURIComponent(category)}`;
+
+              }
+            </script>
 
                 <!-- <input type="radio" class="chip-input" id="shooting" name="shooting" value="shooting">
                 <label class="chip-label" for="shooting">shooting</label> -->
@@ -127,9 +174,24 @@
             <button type="button" 
                 class="chip-label" 
                 data-category="effusion"
-                onclick="window.location.href='/render/search.html?query=effusion'">
+                onclick="goToSearch('effusion')">
                 effusion
             </button>
+
+            <script>
+
+              function goToSearch(category) {
+
+                const { hostname, pathname, origin } = window.location;
+                // Detect '/repo-name' on github.io project sites; empty on localhost/custom domains
+                const base = hostname.endsWith("github.io")
+                  ? "/" + pathname.split("/").filter(Boolean)[0]
+                  : "";
+
+                window.location.href = `${origin}${base}/render/search.html?query=${encodeURIComponent(category)}`;
+
+              }
+            </script>
 
                 <!-- <input type="radio" class="chip-input" id="effusion" name="effusion" value="effusion">
                 <label class="chip-label" for="effusion">effusion</label> -->
