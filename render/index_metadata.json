@@ -1,0 +1,808 @@
+{
+    "Screenshot from 2026-05-17 00-11-22.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/SCREENSHOTS/Screenshot from 2026-05-17 00-11-22.png"
+        },
+        "blogposts": [
+            "zine_0001"
+        ]
+    },
+    "Screenshot from 2026-11-30 11-22-56.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/SCREENSHOTS/Screenshot from 2026-11-30 11-22-56.png"
+        },
+        "blogposts": [
+            "zine_0001"
+        ]
+    },
+    "Screenshot from 2026-11-30 11-20-27.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/SCREENSHOTS/Screenshot from 2026-11-30 11-20-27.png"
+        },
+        "blogposts": [
+            "zine_0001"
+        ]
+    },
+    "Pasted image 20261202182527.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/SCREENSHOTS/Pasted image 20261202182527.png"
+        },
+        "blogposts": [
+            "zine_0002"
+        ]
+    },
+    "Pasted image 20261203001413.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/SCREENSHOTS/Pasted image 20261203001413.png"
+        },
+        "blogposts": [
+            "zine_0002"
+        ]
+    },
+    "jaen-drive-5.mp4": {
+        "type": "VIDEO",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/MEDIA/video/jaen-drive-5.mp4"
+        },
+        "blogposts": [
+            "issue-0008-steering-lock"
+        ]
+    },
+    "DSC03063.jpg": {
+        "type": "IMAGE",
+        "date": "2026:07:18 19:15:51",
+        "srcs": {
+            "src_1200": "../vault_target/MEDIA/darktable_exported_1200/DSC03063.jpg",
+            "src_600": "../vault_target/MEDIA/darktable_exported_600/DSC03063.jpg"
+        },
+        "blogposts": [
+            "issue-0008-steering-lock",
+            "issue-0007-summer-back"
+        ]
+    },
+    "DSC04330.jpg": {
+        "type": "IMAGE",
+        "date": "2026:11:29 15:37:45",
+        "srcs": {
+            "src_1200": "../vault_target/MEDIA/darktable_exported_1200/DSC04330.jpg",
+            "src_600": "../vault_target/MEDIA/darktable_exported_600/DSC04330.jpg"
+        },
+        "blogposts": [
+            "issue-0010-fisheye-lenses"
+        ]
+    },
+    "DSC04349.jpg": {
+        "type": "IMAGE",
+        "date": "2026:11:29 15:51:21",
+        "srcs": {
+            "src_1200": "../vault_target/MEDIA/darktable_exported_1200/DSC04349.jpg",
+            "src_600": "../vault_target/MEDIA/darktable_exported_600/DSC04349.jpg"
+        },
+        "blogposts": [
+            "issue-0010-fisheye-lenses"
+        ]
+    },
+    "DSC04420.jpg": {
+        "type": "IMAGE",
+        "date": "2026:12:01 11:12:07",
+        "srcs": {
+            "src_1200": "../vault_target/MEDIA/darktable_exported_1200/DSC04420.jpg",
+            "src_600": "../vault_target/MEDIA/darktable_exported_600/DSC04420.jpg"
+        },
+        "blogposts": [
+            "issue-0010-fisheye-lenses"
+        ]
+    },
+    "DSC04463.jpg": {
+        "type": "IMAGE",
+        "date": "2026:12:06 18:47:43",
+        "srcs": {
+            "src_1200": "../vault_target/MEDIA/darktable_exported_1200/DSC04463.jpg",
+            "src_600": "../vault_target/MEDIA/darktable_exported_600/DSC04463.jpg"
+        },
+        "blogposts": [
+            "issue-0010-fisheye-lenses"
+        ]
+    },
+    "DSC04479.jpg": {
+        "type": "IMAGE",
+        "date": "2026:12:06 18:54:30",
+        "srcs": {
+            "src_1200": "../vault_target/MEDIA/darktable_exported_1200/DSC04479.jpg",
+            "src_600": "../vault_target/MEDIA/darktable_exported_600/DSC04479.jpg"
+        },
+        "blogposts": [
+            "issue-0010-fisheye-lenses"
+        ]
+    },
+    "DSC03210.JPG": {
+        "type": "IMAGE",
+        "date": "2026:08:03 14:42:49",
+        "srcs": {
+            "src_1200": "../vault_target/MEDIA/darktable_exported_1200/DSC03210.jpg",
+            "src_600": "../vault_target/MEDIA/darktable_exported_600/DSC03210.jpg"
+        },
+        "blogposts": [
+            "issue-0007-summer-back"
+        ]
+    },
+    "DSC03217.JPG": {
+        "type": "IMAGE",
+        "date": "2026:08:05 09:55:39",
+        "srcs": {
+            "src_1200": "../vault_target/MEDIA/darktable_exported_1200/DSC03217.jpg",
+            "src_600": "../vault_target/MEDIA/darktable_exported_600/DSC03217.jpg"
+        },
+        "blogposts": [
+            "issue-0007-summer-back"
+        ]
+    },
+    "DSC03247.JPG": {
+        "type": "IMAGE",
+        "date": "2026:08:05 12:50:51",
+        "srcs": {
+            "src_1200": "../vault_target/MEDIA/darktable_exported_1200/DSC03247.jpg",
+            "src_600": "../vault_target/MEDIA/darktable_exported_600/DSC03247.jpg"
+        },
+        "blogposts": [
+            "issue-0007-summer-back"
+        ]
+    },
+    "DSC03257.JPG": {
+        "type": "IMAGE",
+        "date": "2026:08:06 01:33:27",
+        "srcs": {
+            "src_1200": "../vault_target/MEDIA/darktable_exported_1200/DSC03257.jpg",
+            "src_600": "../vault_target/MEDIA/darktable_exported_600/DSC03257.jpg"
+        },
+        "blogposts": [
+            "issue-0007-summer-back"
+        ]
+    },
+    "DSC03358.jpg": {
+        "type": "IMAGE",
+        "date": "2026:08:21 17:17:25",
+        "srcs": {
+            "src_1200": "../vault_target/MEDIA/darktable_exported_1200/DSC03358.jpg",
+            "src_600": "../vault_target/MEDIA/darktable_exported_600/DSC03358.jpg"
+        },
+        "blogposts": [
+            "issue-0007-summer-back"
+        ]
+    },
+    "DSC03489.jpg": {
+        "type": "IMAGE",
+        "date": "2026:08:28 20:42:16",
+        "srcs": {
+            "src_1200": "../vault_target/MEDIA/darktable_exported_1200/DSC03489.jpg",
+            "src_600": "../vault_target/MEDIA/darktable_exported_600/DSC03489.jpg"
+        },
+        "blogposts": [
+            "issue-0007-summer-back"
+        ]
+    },
+    "DSC03395.jpg": {
+        "type": "IMAGE",
+        "date": "2026:08:21 21:07:21",
+        "srcs": {
+            "src_1200": "../vault_target/MEDIA/darktable_exported_1200/DSC03395.jpg",
+            "src_600": "../vault_target/MEDIA/darktable_exported_600/DSC03395.jpg"
+        },
+        "blogposts": [
+            "issue-0007-summer-back"
+        ]
+    },
+    "DSC02765.jpg": {
+        "type": "IMAGE",
+        "date": "2026:04:05 11:58:22",
+        "srcs": {
+            "src_1200": "../vault_target/MEDIA/darktable_exported_1200/DSC02765.jpg",
+            "src_600": "../vault_target/MEDIA/darktable_exported_600/DSC02765.jpg"
+        },
+        "blogposts": [
+            "issue-0016-coping-views"
+        ]
+    },
+    "DSC02763.jpg": {
+        "type": "IMAGE",
+        "date": "2026:04:05 11:57:54",
+        "srcs": {
+            "src_1200": "../vault_target/MEDIA/darktable_exported_1200/DSC02763.jpg",
+            "src_600": "../vault_target/MEDIA/darktable_exported_600/DSC02763.jpg"
+        },
+        "blogposts": [
+            "issue-0016-coping-views"
+        ]
+    },
+    "DSC02769.jpg": {
+        "type": "IMAGE",
+        "date": "2026:04:05 12:00:25",
+        "srcs": {
+            "src_1200": "../vault_target/MEDIA/darktable_exported_1200/DSC02769.jpg",
+            "src_600": "../vault_target/MEDIA/darktable_exported_600/DSC02769.jpg"
+        },
+        "blogposts": [
+            "issue-0016-coping-views"
+        ]
+    },
+    "Screenshot from 2026-12-11 16-10-18.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/GALLERY/MOSAICS-12-11/Screenshot from 2026-12-11 16-10-18.png"
+        },
+        "blogposts": [
+            "issue-0009-mosaics-from-underground"
+        ]
+    },
+    "Screenshot from 2026-12-11 16-10-57.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/GALLERY/MOSAICS-12-11/Screenshot from 2026-12-11 16-10-57.png"
+        },
+        "blogposts": [
+            "issue-0009-mosaics-from-underground"
+        ]
+    },
+    "Screenshot from 2026-12-11 16-11-26.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/GALLERY/MOSAICS-12-11/Screenshot from 2026-12-11 16-11-26.png"
+        },
+        "blogposts": [
+            "issue-0009-mosaics-from-underground"
+        ]
+    },
+    "Screenshot from 2026-12-11 16-17-38.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/GALLERY/MOSAICS-12-11/Screenshot from 2026-12-11 16-17-38.png"
+        },
+        "blogposts": [
+            "issue-0009-mosaics-from-underground"
+        ]
+    },
+    "Screenshot from 2026-12-11 16-12-07.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/GALLERY/MOSAICS-12-11/Screenshot from 2026-12-11 16-12-07.png"
+        },
+        "blogposts": [
+            "issue-0009-mosaics-from-underground"
+        ]
+    },
+    "Screenshot from 2026-12-11 16-12-36.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/GALLERY/MOSAICS-12-11/Screenshot from 2026-12-11 16-12-36.png"
+        },
+        "blogposts": [
+            "issue-0009-mosaics-from-underground"
+        ]
+    },
+    "Screenshot from 2026-12-11 16-12-53.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/GALLERY/MOSAICS-12-11/Screenshot from 2026-12-11 16-12-53.png"
+        },
+        "blogposts": [
+            "issue-0009-mosaics-from-underground"
+        ]
+    },
+    "Screenshot from 2026-12-11 16-13-08.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/GALLERY/MOSAICS-12-11/Screenshot from 2026-12-11 16-13-08.png"
+        },
+        "blogposts": [
+            "issue-0009-mosaics-from-underground"
+        ]
+    },
+    "Screenshot from 2026-12-11 16-13-35.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/GALLERY/MOSAICS-12-11/Screenshot from 2026-12-11 16-13-35.png"
+        },
+        "blogposts": [
+            "issue-0009-mosaics-from-underground"
+        ]
+    },
+    "Screenshot from 2026-12-11 16-13-53.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/GALLERY/MOSAICS-12-11/Screenshot from 2026-12-11 16-13-53.png"
+        },
+        "blogposts": [
+            "issue-0009-mosaics-from-underground"
+        ]
+    },
+    "Screenshot from 2026-12-11 16-14-16.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/GALLERY/MOSAICS-12-11/Screenshot from 2026-12-11 16-14-16.png"
+        },
+        "blogposts": [
+            "issue-0009-mosaics-from-underground"
+        ]
+    },
+    "Screenshot from 2026-12-11 16-14-43.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/GALLERY/MOSAICS-12-11/Screenshot from 2026-12-11 16-14-43.png"
+        },
+        "blogposts": [
+            "issue-0009-mosaics-from-underground"
+        ]
+    },
+    "Screenshot from 2026-12-11 16-15-02.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/GALLERY/MOSAICS-12-11/Screenshot from 2026-12-11 16-15-02.png"
+        },
+        "blogposts": [
+            "issue-0009-mosaics-from-underground"
+        ]
+    },
+    "DSC_0681.jpg": {
+        "type": "SCREENSHOT",
+        "date": "2026:08:21 14:09:47",
+        "srcs": {
+            "src_org": "../vault_target/GALLERY/DRAWINGS/DSC_0681.jpg"
+        },
+        "blogposts": [
+            "issue-0006-3-line-drawings"
+        ]
+    },
+    "DSC_0685.jpg": {
+        "type": "SCREENSHOT",
+        "date": "2026:08:21 14:10:43",
+        "srcs": {
+            "src_org": "../vault_target/GALLERY/DRAWINGS/DSC_0685.jpg"
+        },
+        "blogposts": [
+            "issue-0006-3-line-drawings"
+        ]
+    },
+    "DSC_0688.jpg": {
+        "type": "SCREENSHOT",
+        "date": "2026:08:21 14:11:29",
+        "srcs": {
+            "src_org": "../vault_target/GALLERY/DRAWINGS/DSC_0688.jpg"
+        },
+        "blogposts": [
+            "issue-0006-3-line-drawings"
+        ]
+    },
+    "DSC03178.jpg": {
+        "type": "IMAGE",
+        "date": "2026:07:25 19:15:50",
+        "srcs": {
+            "src_1200": "../vault_target/MEDIA/darktable_exported_1200/DSC03178.jpg",
+            "src_600": "../vault_target/MEDIA/darktable_exported_600/DSC03178.jpg"
+        },
+        "blogposts": [
+            "issue-0003-reel&format"
+        ]
+    },
+    "DSC02550.jpg": {
+        "type": "IMAGE",
+        "date": "2025:09:24 18:58:29",
+        "srcs": {
+            "src_1200": "../vault_target/MEDIA/darktable_exported_1200/DSC02550.jpg",
+            "src_600": "../vault_target/MEDIA/darktable_exported_600/DSC02550.jpg"
+        },
+        "blogposts": [
+            "issue-0003-reel&format"
+        ]
+    },
+    "DSC02776.jpg": {
+        "type": "IMAGE",
+        "date": "2026:04:05 12:03:25",
+        "srcs": {
+            "src_1200": "../vault_target/MEDIA/darktable_exported_1200/DSC02776.jpg",
+            "src_600": "../vault_target/MEDIA/darktable_exported_600/DSC02776.jpg"
+        },
+        "blogposts": [
+            "issue-0003-reel&format"
+        ]
+    },
+    "DSC02772.jpg": {
+        "type": "IMAGE",
+        "date": "2026:04:05 12:01:46",
+        "srcs": {
+            "src_1200": "../vault_target/MEDIA/darktable_exported_1200/DSC02772.jpg",
+            "src_600": "../vault_target/MEDIA/darktable_exported_600/DSC02772.jpg"
+        },
+        "blogposts": [
+            "issue-0003-reel&format"
+        ]
+    },
+    "DSC02136.jpg": {
+        "type": "IMAGE",
+        "date": "2024:06:07 18:49:07",
+        "srcs": {
+            "src_1200": "../vault_target/MEDIA/darktable_exported_1200/DSC02136.jpg",
+            "src_600": "../vault_target/MEDIA/darktable_exported_600/DSC02136.jpg"
+        },
+        "blogposts": [
+            "issue-0003-reel&format"
+        ]
+    },
+    "DSC02770.jpg": {
+        "type": "IMAGE",
+        "date": "2026:04:05 12:01:10",
+        "srcs": {
+            "src_1200": "../vault_target/MEDIA/darktable_exported_1200/DSC02770.jpg",
+            "src_600": "../vault_target/MEDIA/darktable_exported_600/DSC02770.jpg"
+        },
+        "blogposts": [
+            "issue-0003-reel&format"
+        ]
+    },
+    "DSC02819.JPG": {
+        "type": "IMAGE",
+        "date": "2026:04:26 20:21:51",
+        "srcs": {
+            "src_1200": "../vault_target/MEDIA/darktable_exported_1200/DSC02819.jpg",
+            "src_600": "../vault_target/MEDIA/darktable_exported_600/DSC02819.jpg"
+        },
+        "blogposts": [
+            "issue-0005-plaza-reel"
+        ]
+    },
+    "DSC02822.JPG": {
+        "type": "IMAGE",
+        "date": "2026:04:26 20:22:57",
+        "srcs": {
+            "src_1200": "../vault_target/MEDIA/darktable_exported_1200/DSC02822.jpg",
+            "src_600": "../vault_target/MEDIA/darktable_exported_600/DSC02822.jpg"
+        },
+        "blogposts": [
+            "issue-0005-plaza-reel"
+        ]
+    },
+    "untitled-2clip-volc.mp4": {
+        "type": "VIDEO",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/MEDIA/video/untitled-2clip-volc.mp4"
+        },
+        "blogposts": [
+            "issue-0005-plaza-reel"
+        ]
+    },
+    "DSC02823_exported.jpg": {
+        "type": "SCREENSHOT",
+        "date": "2026:04:26 20:23:35",
+        "srcs": {
+            "src_org": "../vault_target/MEDIA/darktable_exported_1/DSC02823_exported.jpg"
+        },
+        "blogposts": [
+            "issue-0005-plaza-reel"
+        ]
+    },
+    "untitled-fs360.mp4": {
+        "type": "VIDEO",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/MEDIA/untitled-fs360.mp4"
+        },
+        "blogposts": [
+            "issue-0005-plaza-reel"
+        ]
+    },
+    "DSC02820.JPG": {
+        "type": "IMAGE",
+        "date": "2026:04:26 20:22:20",
+        "srcs": {
+            "src_1200": "../vault_target/MEDIA/darktable_exported_1200/DSC02820.jpg",
+            "src_600": "../vault_target/MEDIA/darktable_exported_600/DSC02820.jpg"
+        },
+        "blogposts": [
+            "issue-0005-plaza-reel"
+        ]
+    },
+    "Pasted image 20261214125900.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/SCREENSHOTS/Pasted image 20261214125900.png"
+        },
+        "blogposts": [
+            "issue-0014-A_NEW_MODEL"
+        ]
+    },
+    "Pasted image 20261214121924.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/SCREENSHOTS/Pasted image 20261214121924.png"
+        },
+        "blogposts": [
+            "issue-0014-A_NEW_MODEL"
+        ]
+    },
+    "Pasted image 20261214122108.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/SCREENSHOTS/Pasted image 20261214122108.png"
+        },
+        "blogposts": [
+            "issue-0014-A_NEW_MODEL"
+        ]
+    },
+    "Pasted image 20261215131254.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/SCREENSHOTS/Pasted image 20261215131254.png"
+        },
+        "blogposts": [
+            "issue-0014-A_NEW_MODEL"
+        ]
+    },
+    "Pasted image 20261214122215.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/SCREENSHOTS/Pasted image 20261214122215.png"
+        },
+        "blogposts": [
+            "issue-0014-A_NEW_MODEL"
+        ]
+    },
+    "Pasted image 20261215125533.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/SCREENSHOTS/Pasted image 20261215125533.png"
+        },
+        "blogposts": [
+            "issue-0014-A_NEW_MODEL"
+        ]
+    },
+    "Pasted image 20261215131144.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/SCREENSHOTS/Pasted image 20261215131144.png"
+        },
+        "blogposts": [
+            "issue-0014-A_NEW_MODEL"
+        ]
+    },
+    "Pasted image 20261215133248.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/SCREENSHOTS/Pasted image 20261215133248.png"
+        },
+        "blogposts": [
+            "issue-0014-A_NEW_MODEL"
+        ]
+    },
+    "Pasted image 20261214130055.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/SCREENSHOTS/Pasted image 20261214130055.png"
+        },
+        "blogposts": [
+            "issue-0014-A_NEW_MODEL"
+        ]
+    },
+    "Pasted image 20261210125549.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/SCREENSHOTS/Pasted image 20261210125549.png"
+        },
+        "blogposts": [
+            "issue-0013-CADBIM-iterations"
+        ]
+    },
+    "Screenshot from 2026-12-11 17-17-06.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/SCREENSHOTS/Screenshot from 2026-12-11 17-17-06.png"
+        },
+        "blogposts": [
+            "issue-0013-CADBIM-iterations"
+        ]
+    },
+    "Screenshot from 2026-12-11 17-17-51.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/SCREENSHOTS/Screenshot from 2026-12-11 17-17-51.png"
+        },
+        "blogposts": [
+            "issue-0013-CADBIM-iterations"
+        ]
+    },
+    "Screenshot from 2026-12-11 17-18-16.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/SCREENSHOTS/Screenshot from 2026-12-11 17-18-16.png"
+        },
+        "blogposts": [
+            "issue-0013-CADBIM-iterations"
+        ]
+    },
+    "Pasted image 20261215191030.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/SCREENSHOTS/Pasted image 20261215191030.png"
+        },
+        "blogposts": [
+            "issue-0012-A-GREAT_PUSH"
+        ]
+    },
+    "Pasted image 20261215191016.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/SCREENSHOTS/Pasted image 20261215191016.png"
+        },
+        "blogposts": [
+            "issue-0012-A-GREAT_PUSH"
+        ]
+    },
+    "Pasted image 20261215190959.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/SCREENSHOTS/Pasted image 20261215190959.png"
+        },
+        "blogposts": [
+            "issue-0012-A-GREAT_PUSH"
+        ]
+    },
+    "think_028-JJI-3-algo-0.2.Sharp 2026-04-09 14.05.39.excalidraw.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/GALLERY/2026-12-12-SHARP-FEATURES-DESIGN/think_028-JJI-3-algo-0.2.Sharp 2026-04-09 14.05.39.excalidraw.png"
+        },
+        "blogposts": [
+            "issue-0015-DESIGN-OVER-METHODs"
+        ]
+    },
+    "think_028-JJI-3-algo-0.2.Sharp 2026-04-09 14.03.56.excalidraw.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/GALLERY/2026-12-12-SHARP-FEATURES-DESIGN/think_028-JJI-3-algo-0.2.Sharp 2026-04-09 14.03.56.excalidraw.png"
+        },
+        "blogposts": [
+            "issue-0015-DESIGN-OVER-METHODs"
+        ]
+    },
+    "think_028-JJI-3-algo-0.2.Sharp 2026-04-09 14.04.34.excalidraw.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/GALLERY/2026-12-12-SHARP-FEATURES-DESIGN/think_028-JJI-3-algo-0.2.Sharp 2026-04-09 14.04.34.excalidraw.png"
+        },
+        "blogposts": [
+            "issue-0015-DESIGN-OVER-METHODs"
+        ]
+    },
+    "00340.mp4": {
+        "type": "VIDEO",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/MEDIA/00340.mp4"
+        },
+        "blogposts": [
+            "issue-0004-red-river-rocks"
+        ]
+    },
+    "00346.mp4": {
+        "type": "VIDEO",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/MEDIA/00346.mp4"
+        },
+        "blogposts": [
+            "issue-0004-red-river-rocks"
+        ]
+    },
+    "00347.mp4": {
+        "type": "VIDEO",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/MEDIA/00347.mp4"
+        },
+        "blogposts": [
+            "issue-0004-red-river-rocks"
+        ]
+    },
+    "1-fandisk00.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/GALLERY/assets/1-fandisk00.png"
+        },
+        "blogposts": [
+            "issue-0011-POINTCLOUDS_AND-ALIKE"
+        ]
+    },
+    "2-only_flat_surfaces01.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/GALLERY/assets/2-only_flat_surfaces01.png"
+        },
+        "blogposts": [
+            "issue-0011-POINTCLOUDS_AND-ALIKE"
+        ]
+    },
+    "3-fandisk_test02.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/GALLERY/assets/3-fandisk_test02.png"
+        },
+        "blogposts": [
+            "issue-0011-POINTCLOUDS_AND-ALIKE"
+        ]
+    },
+    "4-fandisk_test-local03.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/GALLERY/assets/4-fandisk_test-local03.png"
+        },
+        "blogposts": [
+            "issue-0011-POINTCLOUDS_AND-ALIKE"
+        ]
+    },
+    "5-fandisk_test-local-adaptative-custom04.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/GALLERY/assets/5-fandisk_test-local-adaptative-custom04.png"
+        },
+        "blogposts": [
+            "issue-0011-POINTCLOUDS_AND-ALIKE"
+        ]
+    },
+    "6-fandisk_test-local-adaptative05.png": {
+        "type": "SCREENSHOT",
+        "date": null,
+        "srcs": {
+            "src_org": "../vault_target/GALLERY/assets/6-fandisk_test-local-adaptative05.png"
+        },
+        "blogposts": [
+            "issue-0011-POINTCLOUDS_AND-ALIKE"
+        ]
+    }
+}

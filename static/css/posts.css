@@ -1,0 +1,29 @@
+
+:is(.blogpost_container, .filter_container) ul {
+    list-style: none;       
+    padding: 0;             
+    margin: 0;              
+}
+
+:is(.blogpost_container, .filter_container) ul li {
+    display: flex;                  /* Aligns child elements in a row */
+    justify-content: space-between; /* Pushes the title left and the date right */
+    align-items: center;            /* Aligns them vertically in the center */
+    margin: 0.25em;
+    padding: 0.25em 0.75em; 
+    background: #ddd;       /* Light gray base */
+    color: #222;            /* Dark text for contrast */
+    border-radius: 5px;  
+    transition: background 0.3s ease, transform 0.3s ease; /* Smooth transition */
+}
+
+:is(.blogpost_container, .filter_container) ul li:hover {  
+    background: #bbb;       /* Darkens the gray background on hover */
+    transform: scale(1.01); /* Slightly grows the entire item */
+}
+
+.date {
+  color: #666; 
+  font-size: 0.9em;
+  margin-left: 20px; /* Prevents text collision -> if text long */
+}

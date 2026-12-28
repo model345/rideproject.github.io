@@ -1,0 +1,33 @@
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. THE MAIN COLUMN (Your simple vertical container) */
+.main-column {
+    max-width: 850px;
+    margin: 40px auto; 
+    padding: 0 20px; 
+}
+
+.main-column p {
+    margin-bottom: 15px;
+}
+
+/* 3. FOOTER (Often needs items centered or spaced out) */
+.footer {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+    background-color: #f4f4f4;
+    margin-top: auto; 
+}
+
+.vault-img {   
+    width: 100%;       
+    height: auto;
+}
