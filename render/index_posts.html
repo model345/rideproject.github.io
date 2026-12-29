@@ -70,11 +70,25 @@
     <a href="#contact">Contact</a> -->
 
     <div class="search-container">
-        <form action="/render/search.html">
+        <form id="search-form" action="">
               <input type="text" placeholder="Search.." name="query" required>>
               <button type="submit"><i class="fa fa-search"></i></button>
         </form>
     </div>
+
+    <script>
+
+    const searchForm = document.getElementById('search-form');
+
+    const { hostname, pathname, origin } = window.location;
+
+    const base = hostname.endsWith("github.io")
+      ? "/" + pathname.split("/").filter(Boolean)[0]
+      : "";
+
+    searchForm.action = `${origin}${base}/render/search.html`;
+
+    </script>
 
 </div>
 
@@ -100,21 +114,6 @@
                 zine
             </button>
 
-            <script>
-
-              function goToSearch(category) {
-
-                const { hostname, pathname, origin } = window.location;
-                // Detect '/repo-name' on github.io project sites; empty on localhost/custom domains
-                const base = hostname.endsWith("github.io")
-                  ? "/" + pathname.split("/").filter(Boolean)[0]
-                  : "";
-
-                window.location.href = `${origin}${base}/render/search.html?query=${encodeURIComponent(category)}`;
-
-              }
-            </script>
-
                 <!-- <input type="radio" class="chip-input" id="zine" name="zine" value="zine">
                 <label class="chip-label" for="zine">zine</label> -->
 
@@ -126,21 +125,6 @@
                 onclick="goToSearch('blogpost')">
                 blogpost
             </button>
-
-            <script>
-
-              function goToSearch(category) {
-
-                const { hostname, pathname, origin } = window.location;
-                // Detect '/repo-name' on github.io project sites; empty on localhost/custom domains
-                const base = hostname.endsWith("github.io")
-                  ? "/" + pathname.split("/").filter(Boolean)[0]
-                  : "";
-
-                window.location.href = `${origin}${base}/render/search.html?query=${encodeURIComponent(category)}`;
-
-              }
-            </script>
 
                 <!-- <input type="radio" class="chip-input" id="blogpost" name="blogpost" value="blogpost">
                 <label class="chip-label" for="blogpost">blogpost</label> -->
@@ -154,21 +138,6 @@
                 tuck-knee
             </button>
 
-            <script>
-
-              function goToSearch(category) {
-
-                const { hostname, pathname, origin } = window.location;
-                // Detect '/repo-name' on github.io project sites; empty on localhost/custom domains
-                const base = hostname.endsWith("github.io")
-                  ? "/" + pathname.split("/").filter(Boolean)[0]
-                  : "";
-
-                window.location.href = `${origin}${base}/render/search.html?query=${encodeURIComponent(category)}`;
-
-              }
-            </script>
-
                 <!-- <input type="radio" class="chip-input" id="tuck-knee" name="tuck-knee" value="tuck-knee">
                 <label class="chip-label" for="tuck-knee">tuck-knee</label> -->
 
@@ -180,21 +149,6 @@
                 onclick="goToSearch('reel')">
                 reel
             </button>
-
-            <script>
-
-              function goToSearch(category) {
-
-                const { hostname, pathname, origin } = window.location;
-                // Detect '/repo-name' on github.io project sites; empty on localhost/custom domains
-                const base = hostname.endsWith("github.io")
-                  ? "/" + pathname.split("/").filter(Boolean)[0]
-                  : "";
-
-                window.location.href = `${origin}${base}/render/search.html?query=${encodeURIComponent(category)}`;
-
-              }
-            </script>
 
                 <!-- <input type="radio" class="chip-input" id="reel" name="reel" value="reel">
                 <label class="chip-label" for="reel">reel</label> -->
@@ -208,21 +162,6 @@
                 rolling
             </button>
 
-            <script>
-
-              function goToSearch(category) {
-
-                const { hostname, pathname, origin } = window.location;
-                // Detect '/repo-name' on github.io project sites; empty on localhost/custom domains
-                const base = hostname.endsWith("github.io")
-                  ? "/" + pathname.split("/").filter(Boolean)[0]
-                  : "";
-
-                window.location.href = `${origin}${base}/render/search.html?query=${encodeURIComponent(category)}`;
-
-              }
-            </script>
-
                 <!-- <input type="radio" class="chip-input" id="rolling" name="rolling" value="rolling">
                 <label class="chip-label" for="rolling">rolling</label> -->
 
@@ -234,21 +173,6 @@
                 onclick="goToSearch('mosaics')">
                 mosaics
             </button>
-
-            <script>
-
-              function goToSearch(category) {
-
-                const { hostname, pathname, origin } = window.location;
-                // Detect '/repo-name' on github.io project sites; empty on localhost/custom domains
-                const base = hostname.endsWith("github.io")
-                  ? "/" + pathname.split("/").filter(Boolean)[0]
-                  : "";
-
-                window.location.href = `${origin}${base}/render/search.html?query=${encodeURIComponent(category)}`;
-
-              }
-            </script>
 
                 <!-- <input type="radio" class="chip-input" id="mosaics" name="mosaics" value="mosaics">
                 <label class="chip-label" for="mosaics">mosaics</label> -->
@@ -262,21 +186,6 @@
                 shooting
             </button>
 
-            <script>
-
-              function goToSearch(category) {
-
-                const { hostname, pathname, origin } = window.location;
-                // Detect '/repo-name' on github.io project sites; empty on localhost/custom domains
-                const base = hostname.endsWith("github.io")
-                  ? "/" + pathname.split("/").filter(Boolean)[0]
-                  : "";
-
-                window.location.href = `${origin}${base}/render/search.html?query=${encodeURIComponent(category)}`;
-
-              }
-            </script>
-
                 <!-- <input type="radio" class="chip-input" id="shooting" name="shooting" value="shooting">
                 <label class="chip-label" for="shooting">shooting</label> -->
 
@@ -288,21 +197,6 @@
                 onclick="goToSearch('effusion')">
                 effusion
             </button>
-
-            <script>
-
-              function goToSearch(category) {
-
-                const { hostname, pathname, origin } = window.location;
-                // Detect '/repo-name' on github.io project sites; empty on localhost/custom domains
-                const base = hostname.endsWith("github.io")
-                  ? "/" + pathname.split("/").filter(Boolean)[0]
-                  : "";
-
-                window.location.href = `${origin}${base}/render/search.html?query=${encodeURIComponent(category)}`;
-
-              }
-            </script>
 
                 <!-- <input type="radio" class="chip-input" id="effusion" name="effusion" value="effusion">
                 <label class="chip-label" for="effusion">effusion</label> -->
@@ -316,21 +210,6 @@
                 urban_interactions
             </button>
 
-            <script>
-
-              function goToSearch(category) {
-
-                const { hostname, pathname, origin } = window.location;
-                // Detect '/repo-name' on github.io project sites; empty on localhost/custom domains
-                const base = hostname.endsWith("github.io")
-                  ? "/" + pathname.split("/").filter(Boolean)[0]
-                  : "";
-
-                window.location.href = `${origin}${base}/render/search.html?query=${encodeURIComponent(category)}`;
-
-              }
-            </script>
-
                 <!-- <input type="radio" class="chip-input" id="urban_interactions" name="urban_interactions" value="urban_interactions">
                 <label class="chip-label" for="urban_interactions">urban_interactions</label> -->
 
@@ -343,21 +222,6 @@
                 the_Lab
             </button>
 
-            <script>
-
-              function goToSearch(category) {
-
-                const { hostname, pathname, origin } = window.location;
-                // Detect '/repo-name' on github.io project sites; empty on localhost/custom domains
-                const base = hostname.endsWith("github.io")
-                  ? "/" + pathname.split("/").filter(Boolean)[0]
-                  : "";
-
-                window.location.href = `${origin}${base}/render/search.html?query=${encodeURIComponent(category)}`;
-
-              }
-            </script>
-
                 <!-- <input type="radio" class="chip-input" id="the_Lab" name="the_Lab" value="the_Lab">
                 <label class="chip-label" for="the_Lab">the_Lab</label> -->
 
@@ -369,21 +233,6 @@
                 onclick="goToSearch('prototype')">
                 prototype
             </button>
-
-            <script>
-
-              function goToSearch(category) {
-
-                const { hostname, pathname, origin } = window.location;
-                // Detect '/repo-name' on github.io project sites; empty on localhost/custom domains
-                const base = hostname.endsWith("github.io")
-                  ? "/" + pathname.split("/").filter(Boolean)[0]
-                  : "";
-
-                window.location.href = `${origin}${base}/render/search.html?query=${encodeURIComponent(category)}`;
-
-              }
-            </script>
 
                 <!-- <input type="radio" class="chip-input" id="prototype" name="prototype" value="prototype">
                 <label class="chip-label" for="prototype">prototype</label> -->
@@ -400,82 +249,82 @@
         
             <li>
                 <a href="./zine_0001.html">./zine_0001.html</a>
-                <time datetime="2026-11-05" class="date">Nov 05, 2026</time>
+                <time datetime="2026:12:15" class="date">2026:12:15</time>
             </li>
         
             <li>
                 <a href="./zine_0002.html">./zine_0002.html</a>
-                <time datetime="2026-11-05" class="date">Nov 05, 2026</time>
+                <time datetime="2026:12:15" class="date">2026:12:15</time>
             </li>
         
             <li>
                 <a href="./issue-0008-steering-lock.html">./issue-0008-steering-lock.html</a>
-                <time datetime="2026-11-05" class="date">Nov 05, 2026</time>
+                <time datetime="2026:12:28" class="date">2026:12:28</time>
             </li>
         
             <li>
                 <a href="./issue-0010-fisheye-lenses.html">./issue-0010-fisheye-lenses.html</a>
-                <time datetime="2026-11-05" class="date">Nov 05, 2026</time>
+                <time datetime="2026:12:15" class="date">2026:12:15</time>
             </li>
         
             <li>
                 <a href="./issue-0007-summer-back.html">./issue-0007-summer-back.html</a>
-                <time datetime="2026-11-05" class="date">Nov 05, 2026</time>
+                <time datetime="2026:12:28" class="date">2026:12:28</time>
             </li>
         
             <li>
                 <a href="./issue-0016-coping-views.html">./issue-0016-coping-views.html</a>
-                <time datetime="2026-11-05" class="date">Nov 05, 2026</time>
+                <time datetime="2026:12:20" class="date">2026:12:20</time>
             </li>
         
             <li>
                 <a href="./issue-0009-mosaics-from-underground.html">./issue-0009-mosaics-from-underground.html</a>
-                <time datetime="2026-11-05" class="date">Nov 05, 2026</time>
+                <time datetime="2026:12:15" class="date">2026:12:15</time>
             </li>
         
             <li>
                 <a href="./issue-0006-3-line-drawings.html">./issue-0006-3-line-drawings.html</a>
-                <time datetime="2026-11-05" class="date">Nov 05, 2026</time>
+                <time datetime="2026:12:28" class="date">2026:12:28</time>
             </li>
         
             <li>
                 <a href="./issue-0003-reel&amp;format.html">./issue-0003-reel&amp;format.html</a>
-                <time datetime="2026-11-05" class="date">Nov 05, 2026</time>
+                <time datetime="2026:12:16" class="date">2026:12:16</time>
             </li>
         
             <li>
                 <a href="./issue-0005-plaza-reel.html">./issue-0005-plaza-reel.html</a>
-                <time datetime="2026-11-05" class="date">Nov 05, 2026</time>
+                <time datetime="2026:12:15" class="date">2026:12:15</time>
             </li>
         
             <li>
                 <a href="./issue-0014-A_NEW_MODEL.html">./issue-0014-A_NEW_MODEL.html</a>
-                <time datetime="2026-11-05" class="date">Nov 05, 2026</time>
+                <time datetime="2026:12:28" class="date">2026:12:28</time>
             </li>
         
             <li>
                 <a href="./issue-0013-CADBIM-iterations.html">./issue-0013-CADBIM-iterations.html</a>
-                <time datetime="2026-11-05" class="date">Nov 05, 2026</time>
+                <time datetime="2026:12:28" class="date">2026:12:28</time>
             </li>
         
             <li>
                 <a href="./issue-0012-A-GREAT_PUSH.html">./issue-0012-A-GREAT_PUSH.html</a>
-                <time datetime="2026-11-05" class="date">Nov 05, 2026</time>
+                <time datetime="2026:12:28" class="date">2026:12:28</time>
             </li>
         
             <li>
                 <a href="./issue-0015-DESIGN-OVER-METHODs.html">./issue-0015-DESIGN-OVER-METHODs.html</a>
-                <time datetime="2026-11-05" class="date">Nov 05, 2026</time>
+                <time datetime="2026:12:16" class="date">2026:12:16</time>
             </li>
         
             <li>
                 <a href="./issue-0004-red-river-rocks.html">./issue-0004-red-river-rocks.html</a>
-                <time datetime="2026-11-05" class="date">Nov 05, 2026</time>
+                <time datetime="2026:12:15" class="date">2026:12:15</time>
             </li>
         
             <li>
                 <a href="./issue-0011-POINTCLOUDS_AND-ALIKE.html">./issue-0011-POINTCLOUDS_AND-ALIKE.html</a>
-                <time datetime="2026-11-05" class="date">Nov 05, 2026</time>
+                <time datetime="2026:12:15" class="date">2026:12:15</time>
             </li>
         
         </ul>

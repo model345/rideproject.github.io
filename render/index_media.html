@@ -99,11 +99,25 @@
     <a href="#contact">Contact</a> -->
 
     <div class="search-container">
-        <form action="/render/search.html">
+        <form id="search-form" action="">
               <input type="text" placeholder="Search.." name="query" required>>
               <button type="submit"><i class="fa fa-search"></i></button>
         </form>
     </div>
+
+    <script>
+
+    const searchForm = document.getElementById('search-form');
+
+    const { hostname, pathname, origin } = window.location;
+
+    const base = hostname.endsWith("github.io")
+      ? "/" + pathname.split("/").filter(Boolean)[0]
+      : "";
+
+    searchForm.action = `${origin}${base}/render/search.html`;
+
+    </script>
 
 </div>
 
@@ -115,7 +129,7 @@
 
     <div class="image-grid">
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:01 18:46:23">
                 <a href="Screenshot from 2026-05-17 00-11-22.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/SCREENSHOTS/Screenshot from 2026-05-17 00-11-22.png" alt="Imagen de galería" class="vault-media">
@@ -124,7 +138,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:01 18:46:55">
                 <a href="Screenshot from 2026-11-30 11-22-56.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/SCREENSHOTS/Screenshot from 2026-11-30 11-22-56.png" alt="Imagen de galería" class="vault-media">
@@ -133,7 +147,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:01 18:47:02">
                 <a href="Screenshot from 2026-11-30 11-20-27.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/SCREENSHOTS/Screenshot from 2026-11-30 11-20-27.png" alt="Imagen de galería" class="vault-media">
@@ -142,7 +156,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:02 17:25:27">
                 <a href="Pasted image 20261202182527.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/SCREENSHOTS/Pasted image 20261202182527.png" alt="Imagen de galería" class="vault-media">
@@ -151,7 +165,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:02 23:14:13">
                 <a href="Pasted image 20261203001413.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/SCREENSHOTS/Pasted image 20261203001413.png" alt="Imagen de galería" class="vault-media">
@@ -160,7 +174,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:09 10:41:23">
                 <a href="jaen-drive-5.mp4.html" class="media-wrapper">
                     
                         <video src="../vault_target/MEDIA/video/jaen-drive-5.mp4#t=0.1" class="vault-media" preload="metadata" muted playsinline></video>
@@ -313,7 +327,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:11 15:10:18">
                 <a href="Screenshot from 2026-12-11 16-10-18.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/GALLERY/MOSAICS-12-11/Screenshot from 2026-12-11 16-10-18.png" alt="Imagen de galería" class="vault-media">
@@ -322,7 +336,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:11 15:10:57">
                 <a href="Screenshot from 2026-12-11 16-10-57.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/GALLERY/MOSAICS-12-11/Screenshot from 2026-12-11 16-10-57.png" alt="Imagen de galería" class="vault-media">
@@ -331,7 +345,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:11 15:11:26">
                 <a href="Screenshot from 2026-12-11 16-11-26.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/GALLERY/MOSAICS-12-11/Screenshot from 2026-12-11 16-11-26.png" alt="Imagen de galería" class="vault-media">
@@ -340,7 +354,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:11 15:17:38">
                 <a href="Screenshot from 2026-12-11 16-17-38.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/GALLERY/MOSAICS-12-11/Screenshot from 2026-12-11 16-17-38.png" alt="Imagen de galería" class="vault-media">
@@ -349,7 +363,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:11 15:12:07">
                 <a href="Screenshot from 2026-12-11 16-12-07.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/GALLERY/MOSAICS-12-11/Screenshot from 2026-12-11 16-12-07.png" alt="Imagen de galería" class="vault-media">
@@ -358,7 +372,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:11 15:12:36">
                 <a href="Screenshot from 2026-12-11 16-12-36.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/GALLERY/MOSAICS-12-11/Screenshot from 2026-12-11 16-12-36.png" alt="Imagen de galería" class="vault-media">
@@ -367,7 +381,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:11 15:12:53">
                 <a href="Screenshot from 2026-12-11 16-12-53.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/GALLERY/MOSAICS-12-11/Screenshot from 2026-12-11 16-12-53.png" alt="Imagen de galería" class="vault-media">
@@ -376,7 +390,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:11 15:13:08">
                 <a href="Screenshot from 2026-12-11 16-13-08.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/GALLERY/MOSAICS-12-11/Screenshot from 2026-12-11 16-13-08.png" alt="Imagen de galería" class="vault-media">
@@ -385,7 +399,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:11 15:13:35">
                 <a href="Screenshot from 2026-12-11 16-13-35.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/GALLERY/MOSAICS-12-11/Screenshot from 2026-12-11 16-13-35.png" alt="Imagen de galería" class="vault-media">
@@ -394,7 +408,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:11 15:13:53">
                 <a href="Screenshot from 2026-12-11 16-13-53.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/GALLERY/MOSAICS-12-11/Screenshot from 2026-12-11 16-13-53.png" alt="Imagen de galería" class="vault-media">
@@ -403,7 +417,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:11 15:14:16">
                 <a href="Screenshot from 2026-12-11 16-14-16.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/GALLERY/MOSAICS-12-11/Screenshot from 2026-12-11 16-14-16.png" alt="Imagen de galería" class="vault-media">
@@ -412,7 +426,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:11 15:14:43">
                 <a href="Screenshot from 2026-12-11 16-14-43.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/GALLERY/MOSAICS-12-11/Screenshot from 2026-12-11 16-14-43.png" alt="Imagen de galería" class="vault-media">
@@ -421,7 +435,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:11 15:15:02">
                 <a href="Screenshot from 2026-12-11 16-15-02.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/GALLERY/MOSAICS-12-11/Screenshot from 2026-12-11 16-15-02.png" alt="Imagen de galería" class="vault-media">
@@ -430,7 +444,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:28 13:11:37">
                 <a href="DSC_0681.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/GALLERY/DRAWINGS/DSC_0681.png" alt="Imagen de galería" class="vault-media">
@@ -439,7 +453,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:28 13:11:40">
                 <a href="DSC_0685.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/GALLERY/DRAWINGS/DSC_0685.png" alt="Imagen de galería" class="vault-media">
@@ -448,7 +462,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:28 13:11:42">
                 <a href="DSC_0688.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/GALLERY/DRAWINGS/DSC_0688.png" alt="Imagen de galería" class="vault-media">
@@ -529,7 +543,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:08:26 16:02:52">
                 <a href="untitled-2clip-volc.mp4.html" class="media-wrapper">
                     
                         <video src="../vault_target/MEDIA/video/untitled-2clip-volc.mp4#t=0.1" class="vault-media" preload="metadata" muted playsinline></video>
@@ -547,7 +561,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:08:25 17:02:09">
                 <a href="untitled-fs360.mp4.html" class="media-wrapper">
                     
                         <video src="../vault_target/MEDIA/untitled-fs360.mp4#t=0.1" class="vault-media" preload="metadata" muted playsinline></video>
@@ -565,7 +579,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:14 11:59:00">
                 <a href="Pasted image 20261214125900.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/SCREENSHOTS/Pasted image 20261214125900.png" alt="Imagen de galería" class="vault-media">
@@ -574,7 +588,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:14 11:19:24">
                 <a href="Pasted image 20261214121924.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/SCREENSHOTS/Pasted image 20261214121924.png" alt="Imagen de galería" class="vault-media">
@@ -583,7 +597,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:14 11:21:08">
                 <a href="Pasted image 20261214122108.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/SCREENSHOTS/Pasted image 20261214122108.png" alt="Imagen de galería" class="vault-media">
@@ -592,7 +606,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:15 12:12:54">
                 <a href="Pasted image 20261215131254.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/SCREENSHOTS/Pasted image 20261215131254.png" alt="Imagen de galería" class="vault-media">
@@ -601,7 +615,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:14 11:22:15">
                 <a href="Pasted image 20261214122215.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/SCREENSHOTS/Pasted image 20261214122215.png" alt="Imagen de galería" class="vault-media">
@@ -610,7 +624,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:15 11:55:33">
                 <a href="Pasted image 20261215125533.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/SCREENSHOTS/Pasted image 20261215125533.png" alt="Imagen de galería" class="vault-media">
@@ -619,7 +633,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:15 12:11:44">
                 <a href="Pasted image 20261215131144.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/SCREENSHOTS/Pasted image 20261215131144.png" alt="Imagen de galería" class="vault-media">
@@ -628,7 +642,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:15 12:32:48">
                 <a href="Pasted image 20261215133248.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/SCREENSHOTS/Pasted image 20261215133248.png" alt="Imagen de galería" class="vault-media">
@@ -637,7 +651,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:14 12:00:55">
                 <a href="Pasted image 20261214130055.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/SCREENSHOTS/Pasted image 20261214130055.png" alt="Imagen de galería" class="vault-media">
@@ -646,7 +660,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:10 11:55:49">
                 <a href="Pasted image 20261210125549.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/SCREENSHOTS/Pasted image 20261210125549.png" alt="Imagen de galería" class="vault-media">
@@ -655,7 +669,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:14 12:45:30">
                 <a href="Screenshot from 2026-12-11 17-17-06.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/SCREENSHOTS/Screenshot from 2026-12-11 17-17-06.png" alt="Imagen de galería" class="vault-media">
@@ -664,7 +678,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:14 12:45:31">
                 <a href="Screenshot from 2026-12-11 17-17-51.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/SCREENSHOTS/Screenshot from 2026-12-11 17-17-51.png" alt="Imagen de galería" class="vault-media">
@@ -673,7 +687,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:14 12:45:31">
                 <a href="Screenshot from 2026-12-11 17-18-16.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/SCREENSHOTS/Screenshot from 2026-12-11 17-18-16.png" alt="Imagen de galería" class="vault-media">
@@ -682,7 +696,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:15 18:10:30">
                 <a href="Pasted image 20261215191030.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/SCREENSHOTS/Pasted image 20261215191030.png" alt="Imagen de galería" class="vault-media">
@@ -691,7 +705,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:15 18:10:16">
                 <a href="Pasted image 20261215191016.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/SCREENSHOTS/Pasted image 20261215191016.png" alt="Imagen de galería" class="vault-media">
@@ -700,7 +714,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:12:15 18:09:59">
                 <a href="Pasted image 20261215190959.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/SCREENSHOTS/Pasted image 20261215190959.png" alt="Imagen de galería" class="vault-media">
@@ -709,7 +723,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:04:09 14:38:59">
                 <a href="think_028-JJI-3-algo-0.2.Sharp 2026-04-09 14.05.39.excalidraw.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/GALLERY/2026-12-12-SHARP-FEATURES-DESIGN/think_028-JJI-3-algo-0.2.Sharp 2026-04-09 14.05.39.excalidraw.png" alt="Imagen de galería" class="vault-media">
@@ -718,7 +732,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:04:09 14:39:16">
                 <a href="think_028-JJI-3-algo-0.2.Sharp 2026-04-09 14.03.56.excalidraw.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/GALLERY/2026-12-12-SHARP-FEATURES-DESIGN/think_028-JJI-3-algo-0.2.Sharp 2026-04-09 14.03.56.excalidraw.png" alt="Imagen de galería" class="vault-media">
@@ -727,7 +741,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:04:09 14:39:51">
                 <a href="think_028-JJI-3-algo-0.2.Sharp 2026-04-09 14.04.34.excalidraw.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/GALLERY/2026-12-12-SHARP-FEATURES-DESIGN/think_028-JJI-3-algo-0.2.Sharp 2026-04-09 14.04.34.excalidraw.png" alt="Imagen de galería" class="vault-media">
@@ -736,7 +750,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:08:18 16:02:57">
                 <a href="00340.mp4.html" class="media-wrapper">
                     
                         <video src="../vault_target/MEDIA/00340.mp4#t=0.1" class="vault-media" preload="metadata" muted playsinline></video>
@@ -745,7 +759,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:08:18 16:03:05">
                 <a href="00346.mp4.html" class="media-wrapper">
                     
                         <video src="../vault_target/MEDIA/00346.mp4#t=0.1" class="vault-media" preload="metadata" muted playsinline></video>
@@ -754,7 +768,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:08:18 16:05:47">
                 <a href="00347.mp4.html" class="media-wrapper">
                     
                         <video src="../vault_target/MEDIA/00347.mp4#t=0.1" class="vault-media" preload="metadata" muted playsinline></video>
@@ -763,7 +777,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:04:13 16:38:10">
                 <a href="1-fandisk00.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/GALLERY/assets/1-fandisk00.png" alt="Imagen de galería" class="vault-media">
@@ -772,7 +786,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:04:13 16:38:36">
                 <a href="2-only_flat_surfaces01.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/GALLERY/assets/2-only_flat_surfaces01.png" alt="Imagen de galería" class="vault-media">
@@ -781,7 +795,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:04:13 16:38:59">
                 <a href="3-fandisk_test02.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/GALLERY/assets/3-fandisk_test02.png" alt="Imagen de galería" class="vault-media">
@@ -790,7 +804,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:04:13 16:39:18">
                 <a href="4-fandisk_test-local03.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/GALLERY/assets/4-fandisk_test-local03.png" alt="Imagen de galería" class="vault-media">
@@ -799,7 +813,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:04:13 16:39:50">
                 <a href="5-fandisk_test-local-adaptative-custom04.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/GALLERY/assets/5-fandisk_test-local-adaptative-custom04.png" alt="Imagen de galería" class="vault-media">
@@ -808,7 +822,7 @@
                 </a>
             </div>
         
-            <div class="grid-item" data-date="None">
+            <div class="grid-item" data-date="2026:04:13 16:40:15">
                 <a href="6-fandisk_test-local-adaptative05.png.html" class="media-wrapper">
                     
                         <img src="../vault_target/GALLERY/assets/6-fandisk_test-local-adaptative05.png" alt="Imagen de galería" class="vault-media">

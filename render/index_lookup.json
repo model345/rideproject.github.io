@@ -5,7 +5,8 @@
         "tags": [
             "zine",
             "blogpost"
-        ]
+        ],
+        "date": "2026:12:15 18:47:31"
     },
     {
         "title": "zine_0002",
@@ -14,7 +15,8 @@
             "zine",
             "blogpost",
             "tuck-knee"
-        ]
+        ],
+        "date": "2026:12:15 18:48:27"
     },
     {
         "title": "issue-0008-steering-lock",
@@ -24,7 +26,8 @@
             "reel",
             "rolling",
             "mosaics"
-        ]
+        ],
+        "date": "2026:12:28 12:51:52"
     },
     {
         "title": "issue-0010-fisheye-lenses",
@@ -34,7 +37,8 @@
             "reel",
             "shooting",
             "effusion"
-        ]
+        ],
+        "date": "2026:12:15 18:52:17"
     },
     {
         "title": "issue-0007-summer-back",
@@ -43,7 +47,8 @@
             "blogpost",
             "reel",
             "urban_interactions"
-        ]
+        ],
+        "date": "2026:12:28 13:01:09"
     },
     {
         "title": "issue-0016-coping-views",
@@ -52,7 +57,8 @@
             "blogpost",
             "effusion",
             "mosaics"
-        ]
+        ],
+        "date": "2026:12:20 15:56:20"
     },
     {
         "title": "issue-0009-mosaics-from-underground",
@@ -62,7 +68,8 @@
             "reel",
             "effusion",
             "mosaics"
-        ]
+        ],
+        "date": "2026:12:15 18:52:16"
     },
     {
         "title": "issue-0006-3-line-drawings",
@@ -71,7 +78,8 @@
             "blogpost",
             "reel",
             "effusion"
-        ]
+        ],
+        "date": "2026:12:28 13:13:05"
     },
     {
         "title": "issue-0003-reel&format",
@@ -80,7 +88,8 @@
             "blogpost",
             "reel",
             "effusion"
-        ]
+        ],
+        "date": "2026:12:16 14:03:12"
     },
     {
         "title": "issue-0005-plaza-reel",
@@ -90,7 +99,8 @@
             "reel",
             "shooting",
             "urban_interactions"
-        ]
+        ],
+        "date": "2026:12:15 18:52:23"
     },
     {
         "title": "issue-0014-A_NEW_MODEL",
@@ -100,7 +110,8 @@
             "rolling",
             "the_Lab",
             "prototype"
-        ]
+        ],
+        "date": "2026:12:28 13:03:36"
     },
     {
         "title": "issue-0013-CADBIM-iterations",
@@ -109,7 +120,8 @@
             "blogpost",
             "the_Lab",
             "prototype"
-        ]
+        ],
+        "date": "2026:12:28 13:03:23"
     },
     {
         "title": "issue-0012-A-GREAT_PUSH",
@@ -117,7 +129,8 @@
         "tags": [
             "blogpost",
             "the_Lab"
-        ]
+        ],
+        "date": "2026:12:28 13:02:30"
     },
     {
         "title": "issue-0015-DESIGN-OVER-METHODs",
@@ -126,7 +139,8 @@
             "blogpost",
             "the_Lab",
             "prototype"
-        ]
+        ],
+        "date": "2026:12:16 13:18:33"
     },
     {
         "title": "issue-0004-red-river-rocks",
@@ -135,7 +149,8 @@
             "blogpost",
             "reel",
             "shooting"
-        ]
+        ],
+        "date": "2026:12:15 18:52:26"
     },
     {
         "title": "issue-0011-POINTCLOUDS_AND-ALIKE",
@@ -143,6 +158,7 @@
         "tags": [
             "blogpost",
             "the_Lab"
-        ]
+        ],
+        "date": "2026:12:15 18:38:18"
     }
 ]

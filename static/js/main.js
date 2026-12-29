@@ -41,6 +41,22 @@ function getActiveTagButtons(){
 	}
 };
 
+
+function goToSearch(category) {
+
+    const { hostname, pathname, origin } = window.location;
+    // Detect '/repo-name' on github.io project sites; 
+    // empty on localhost/custom domains
+    const base = hostname.endsWith("github.io")
+      ? "/" + pathname.split("/").filter(Boolean)[0]
+      : "";
+
+    window.location.href = `${origin}${base}/render/search.html?query=${encodeURIComponent(category)}`;
+
+  }
+
+window.goToSearch = goToSearch;
+
 async function readBlogpostTags(){
 
 	// concise: extend to ul under concrete div: <div class="blogpost_container"> 
@@ -71,7 +87,7 @@ async function readBlogpostTags(){
 		const listItemsHTML = filteredPosts.map(post => `
 			<li>
 				<a href= "${post.url}">${post.title}</a>
-				<time datetime="2026-11-05" class="date">Nov 05, 2026</time>
+				<time datetime="${post.date}" class="date">${post.date}</time>
 			</li>
 		`).join("")
 

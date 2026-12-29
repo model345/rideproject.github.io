@@ -68,11 +68,25 @@
     <a href="#contact">Contact</a> -->
 
     <div class="search-container">
-        <form action="/render/search.html">
+        <form id="search-form" action="">
               <input type="text" placeholder="Search.." name="query" required>>
               <button type="submit"><i class="fa fa-search"></i></button>
         </form>
     </div>
+
+    <script>
+
+    const searchForm = document.getElementById('search-form');
+
+    const { hostname, pathname, origin } = window.location;
+
+    const base = hostname.endsWith("github.io")
+      ? "/" + pathname.split("/").filter(Boolean)[0]
+      : "";
+
+    searchForm.action = `${origin}${base}/render/search.html`;
+
+    </script>
 
 </div>
 
@@ -104,7 +118,7 @@
         
             <li>
                 <a href="zine_0001.html">zine_0001.html</a>
-                <time datetime="2026-11-05" class="date">Nov 05, 2026</time>
+                <time datetime="2026:12:15" class="date">2026:12:15</time>
             </li>
         
         </ul>
